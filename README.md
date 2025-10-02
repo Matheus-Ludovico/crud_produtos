@@ -228,4 +228,3 @@ As principais configurações estão em `src/main/resources/application.properti
 - ✅ Paths consistentes (`/produtos`, `/produtos/{id}`)
 - ✅ Validações de entrada (nome máx 30, descrição máx 50, preço > 0)
 - ✅ Estrutura organizada com separação de responsabilidades
-
